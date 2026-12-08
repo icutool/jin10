@@ -1,7 +1,357 @@
 {
   "date": "20261208",
-  "count": 153,
+  "count": 203,
   "articles": [
+    {
+      "title": "【研报观点】12月8日纯苯最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651601.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日纯苯最新观点汇总_8b5d0a41a6.html",
+      "updated_at": "2026-12-08T15:50:43.139625+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日甲醇最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651599.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日甲醇最新观点汇总_b02d82eaff.html",
+      "updated_at": "2026-12-08T15:50:43.154290+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日沪锡最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651600.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日沪锡最新观点汇总_8f57e69950.html",
+      "updated_at": "2026-12-08T15:50:43.324514+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日氧化铝最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651603.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日氧化铝最新观点汇总_e2819113fc.html",
+      "updated_at": "2026-12-08T15:50:43.325546+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日铝合金最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651602.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日铝合金最新观点汇总_69c9688fac.html",
+      "updated_at": "2026-12-08T15:50:43.385726+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日硅铁最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651598.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日硅铁最新观点汇总_ebbf8ff587.html",
+      "updated_at": "2026-12-08T15:50:43.844033+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日工业硅最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651597.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日工业硅最新观点汇总_557e954673.html",
+      "updated_at": "2026-12-08T15:50:43.914356+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日沪铝最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651596.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日沪铝最新观点汇总_006f207d41.html",
+      "updated_at": "2026-12-08T15:50:44.066340+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日棉花最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651595.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日棉花最新观点汇总_3bfb1ea673.html",
+      "updated_at": "2026-12-08T15:50:44.204245+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日沪金最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651594.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日沪金最新观点汇总_7e88d2e035.html",
+      "updated_at": "2026-12-08T15:50:44.220212+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日乙二醇最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651593.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日乙二醇最新观点汇总_b2f90b05b1.html",
+      "updated_at": "2026-12-08T15:50:44.656691+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日锰硅最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651592.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日锰硅最新观点汇总_fcaf055879.html",
+      "updated_at": "2026-12-08T15:50:44.827133+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日豆油最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651591.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日豆油最新观点汇总_e9a48ec8a3.html",
+      "updated_at": "2026-12-08T15:50:44.893131+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日LPG最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651589.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日LPG最新观点汇总_7844edf3ce.html",
+      "updated_at": "2026-12-08T15:50:44.958262+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日白糖最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651588.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日白糖最新观点汇总_f2973caff1.html",
+      "updated_at": "2026-12-08T15:50:45.396579+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日瓶片最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651590.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日瓶片最新观点汇总_99d1a71791.html",
+      "updated_at": "2026-12-08T15:50:45.518629+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日焦炭最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651587.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日焦炭最新观点汇总_23a70523b3.html",
+      "updated_at": "2026-12-08T15:50:45.550630+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日多晶硅最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651584.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日多晶硅最新观点汇总_2cc1157bdc.html",
+      "updated_at": "2026-12-08T15:50:45.705697+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日股指期货最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651585.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日股指期货最新观点汇总_2a5acf3393.html",
+      "updated_at": "2026-12-08T15:50:45.796708+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日短纤最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651583.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日短纤最新观点汇总_7a8ad406ec.html",
+      "updated_at": "2026-12-08T15:50:46.155014+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日红枣最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651581.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日红枣最新观点汇总_2a4f7cf652.html",
+      "updated_at": "2026-12-08T15:50:46.330467+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日铂最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651580.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日铂最新观点汇总_57efacc63b.html",
+      "updated_at": "2026-12-08T15:50:46.454710+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日原油最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651582.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日原油最新观点汇总_28fc2cb97b.html",
+      "updated_at": "2026-12-08T15:50:46.471498+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日对二甲苯最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651578.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日对二甲苯最新观点汇总_6d07901287.html",
+      "updated_at": "2026-12-08T15:50:46.537904+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日沪镍最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651577.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日沪镍最新观点汇总_1ad479c1c5.html",
+      "updated_at": "2026-12-08T15:50:47.088262+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日钯最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651575.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日钯最新观点汇总_5b0dcbfee8.html",
+      "updated_at": "2026-12-08T15:50:47.213544+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日欧线集运最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651576.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日欧线集运最新观点汇总_cd6f80e597.html",
+      "updated_at": "2026-12-08T15:50:47.261669+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日聚丙烯最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651573.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日聚丙烯最新观点汇总_237a5de251.html",
+      "updated_at": "2026-12-08T15:50:47.283570+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日豆粕最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651574.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日豆粕最新观点汇总_c38463c73c.html",
+      "updated_at": "2026-12-08T15:50:47.810466+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日沪银最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651570.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日沪银最新观点汇总_0b5255e447.html",
+      "updated_at": "2026-12-08T15:50:47.969031+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日玉米淀粉最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651572.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日玉米淀粉最新观点汇总_669c3aa96d.html",
+      "updated_at": "2026-12-08T15:50:47.984578+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日PVC最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651569.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日PVC最新观点汇总_0a8ad88ac2.html",
+      "updated_at": "2026-12-08T15:50:48.070888+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日碳酸锂最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651571.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日碳酸锂最新观点汇总_b4ef077f30.html",
+      "updated_at": "2026-12-08T15:50:48.138246+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日豆一最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651568.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日豆一最新观点汇总_6896987ead.html",
+      "updated_at": "2026-12-08T15:50:48.733176+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日国债期货最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651567.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日国债期货最新观点汇总_74fe24dece.html",
+      "updated_at": "2026-12-08T15:50:48.844134+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日橡胶最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651565.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日橡胶最新观点汇总_09deaf30ac.html",
+      "updated_at": "2026-12-08T15:50:48.861379+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日苹果最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651564.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日苹果最新观点汇总_5629af5013.html",
+      "updated_at": "2026-12-08T15:50:48.903290+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日PTA最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651566.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日PTA最新观点汇总_f1b67a81b7.html",
+      "updated_at": "2026-12-08T15:50:48.993754+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日铁矿石最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651562.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日铁矿石最新观点汇总_abcbff323a.html",
+      "updated_at": "2026-12-08T15:50:49.582950+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日沪锌最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651561.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日沪锌最新观点汇总_ec8f768d0f.html",
+      "updated_at": "2026-12-08T15:50:49.599593+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日烧碱最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651560.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日烧碱最新观点汇总_9eaa1177fb.html",
+      "updated_at": "2026-12-08T15:50:49.617841+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日苯乙烯最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651563.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日苯乙烯最新观点汇总_40d4b66d59.html",
+      "updated_at": "2026-12-08T15:50:49.765271+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日燃油最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651559.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日燃油最新观点汇总_4cbd88b879.html",
+      "updated_at": "2026-12-08T15:50:49.929328+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日氢氧化锂最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651558.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日氢氧化锂最新观点汇总_411c178a63.html",
+      "updated_at": "2026-12-08T15:50:50.271709+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日生猪最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651557.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日生猪最新观点汇总_5be6332e68.html",
+      "updated_at": "2026-12-08T15:50:50.358832+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日不锈钢最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651556.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日不锈钢最新观点汇总_73d5b895aa.html",
+      "updated_at": "2026-12-08T15:50:50.612156+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日聚乙烯最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651554.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日聚乙烯最新观点汇总_0c0d8a9ec5.html",
+      "updated_at": "2026-12-08T15:50:50.664552+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日合成橡胶最新观点汇总",
+      "time": "12月08日 15:47",
+      "url": "http://goodsfu.10jqka.com.cn/20261208/c682651555.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日合成橡胶最新观点汇总_9fdabdcabe.html",
+      "updated_at": "2026-12-08T15:50:50.773932+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日花生最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651552.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日花生最新观点汇总_f1b4629b34.html",
+      "updated_at": "2026-12-08T15:50:51.111732+08:00"
+    },
+    {
+      "title": "【研报观点】12月8日鸡蛋最新观点汇总",
+      "time": "12月08日 16:04",
+      "url": "http://goodsfu.10jqka.com.cn/20251208/c682651553.shtml",
+      "site_file": "articles/20261208/【研报观点】12月8日鸡蛋最新观点汇总_0009ccd4a9.html",
+      "updated_at": "2026-12-08T15:50:51.193302+08:00"
+    },
     {
       "title": "【品种策略】甲醇：12月08日多家期货公司晨报观点汇总",
       "time": "12月08日 10:14",
